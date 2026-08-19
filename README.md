@@ -1,11 +1,11 @@
 # ONCODE_Exo
 Repository dédié aux exercices des apprenants
+
 ---
 
 ## Objectif
 
 L'objectif de cet exercice est de vous apprendre à :
-<<<<<<< HEAD
 
 * récupérer un projet depuis GitHub ;
 * avoir une notion de base sur les balises HTML ;
@@ -23,14 +23,6 @@ L'objectif de cet exercice est de vous apprendre à :
 Récupérez le projet depuis ce dépôt GitHub.
 
 ---
-=======
--récupérer un projet depuis GitHub ;
--avoir une notion de base sur les balises html;
--modifier un fichier HTML existant ;
--travailler avec une branche Git ;
--enregistrer vos modifications avec Git ;
--envoyer votre travail sur GitHub.
->>>>>>> ac32abf3dfb1ae28f62c46dfca675dac9c7cbfcf
 
 ### 2. Modifier le fichier `presentation.html`
 
@@ -56,10 +48,6 @@ Une fois votre travail terminé :
 
 ---
 
-<<<<<<< HEAD
 > ⚠️ Vous devez travailler et envoyer votre travail sur la branche **`exo`**.
 
 > ⚠️ Ne faites pas vos modifications directement sur la branche principale.
-=======
-⚠️ Ne faites pas vos modifications directement sur la branche main.
->>>>>>> ac32abf3dfb1ae28f62c46dfca675dac9c7cbfcf
