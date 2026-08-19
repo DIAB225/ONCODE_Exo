@@ -4,11 +4,17 @@ Repository dédié aux exercices des apprenants
 Objectif
 
 L'objectif de cet exercice est de vous apprendre à :
+
 -récupérer un projet depuis GitHub ;
+
 -avoir une notion de base sur les balises html;
+
 -modifier un fichier HTML existant ;
+
 -travailler avec une branche Git ;
+
 -enregistrer vos modifications avec Git ;
+
 -envoyer votre travail sur GitHub.
 
 📋 Consignes
